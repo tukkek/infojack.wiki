@@ -36,6 +36,8 @@ Duration
     10ap drone
     session armour
 
+Ablative
+
 Size (TB)
 
     1 blade
