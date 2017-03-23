@@ -1,1 +1,1 @@
-[[Reference program parameters]]
+[[Program parameters reference]]
