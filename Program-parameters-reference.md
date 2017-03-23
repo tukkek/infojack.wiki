@@ -36,7 +36,7 @@ Duration
     10ap drone
     session armour
 
-Ablative
+Ablative?
 
 Size (TB)
 
